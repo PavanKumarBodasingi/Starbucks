@@ -1,0 +1,191 @@
+@import url(https://db.onlinewebfonts.com/c/d7e8a95865396cddca89b00080d2cba6?family=SoDo+Sans+light=Helvetica=sans-serif);
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: SoDoSans_light, Helvetica, sans-serif;
+}
+.dummy{
+    height: 75px;
+}
+.nav{
+    display: flex;
+    box-shadow: 0px 1px 3px rgb(214, 211, 211);
+    justify-content: space-between;
+    align-items: center;
+    padding: 3px 125px;
+    height: 72px;
+    position: fixed;
+    top: 0px;
+    width: 100vw;
+    background-color: white;
+}
+
+.nav .links ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    gap: 59px;
+    font-family: SoDoSans_light, Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+.nav .links ul li a{
+    text-decoration: none;
+    color: black;
+
+}
+
+.nav .links ul li a:hover{
+    color: #0E382C;
+}
+
+.nav .btns{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    gap: 59px;
+}
+
+.nav .btns input{
+    width: 245px;
+    padding: 10px;
+    color: rgb(181, 177, 177);
+    padding-left: 39px;
+    border: 0px solid;
+    border-radius: 18px;
+    box-shadow: 1px 1px 3px rgb(181, 177, 177);
+}
+.nav .btns .fa-magnifying-glass{
+    position: relative;
+    left: 35px;
+    top: 2px;
+    font-weight: lighter;
+}
+
+.nav .btns .signIn{
+    background-color: transparent;
+    border: 0px solid;
+    font-size: 26px;
+    cursor: pointer;
+}
+.nav .btns .fa-circle-user{
+    font-weight: lighter;
+}
+
+.rewards{
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 122px 5px;
+    background-color: rgba(15, 49, 34, 0.975);
+}
+
+.rewards a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight:lighter;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.rewards button{
+    width: 114px;
+    color: white;
+    border: 1px solid white;
+    border-radius: 25px;
+    padding: 10px 0px;
+    background-color: transparent;
+    font-size: 12px;
+    font-weight:bolder;
+    cursor: pointer;
+    
+}
+.carousel{ 
+    margin-top: 70px;
+}
+.carousel img{
+    width: 100%;
+    padding: 0px 114px;
+}
+
+.food-section{
+    margin: 76px 0px;
+}
+.food-section h2{
+    padding: 0px 125px;
+    color: rgb(30, 57, 50);
+}
+.items{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 0px 125px;
+    margin-top:34px ;
+}
+.items .item{
+    text-align: center;
+    align-items: center;
+}
+.items .item p{
+    font-size: small;
+    font-weight: bold;
+    color: #464040;
+}
+
+.items .item img{
+    height: 106.4px;
+    width: 106.4px;
+    border-radius: 50%;
+    border: 0.8px solid transparent;
+}
+
+.items .item img:hover{
+    transform: scale(0.97);
+    border: 2px solid green;
+}
+
+footer{
+    background-color: #0E382C;
+    padding: 120px 100px 54px;
+    color: whitesmoke;
+}
+footer .About{
+    display: flex;
+    /* align-items:start; */
+}
+footer .foot-box{
+    width: 226px;
+    padding: 0px 12px;
+    font-size: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    line-height: 26px;
+}
+footer .social{
+    display: flex;
+    padding-bottom: 54px;
+}
+footer .app{
+    line-height: 26px;
+    gap: 14px;
+}
+footer .legal{
+    display: flex;
+    justify-content: space-between;
+    font-size: x-small;
+    padding: 20px 0px 0px;
+}
+footer .terms{
+    display: flex;
+    font-size: small;
+}
+footer .terms p{
+    padding-right: 10px;
+    margin-right: 10px;
+    border-right: 1px solid gray;
+}
